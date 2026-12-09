@@ -95,6 +95,8 @@
 - [Dr. Jared Videll Trained as a Teacher First, and It Shaped Four Decades of Heart Care](https://thedynamotimes.com/press-releases/jared-videll-teacher-prevention-house-staff)
 - [From Statesboro to Key West, Amy Salanty Has Always Been the Nurse Others Turn To](https://thedynamotimes.com/press-releases/amy-salanty-charge-nurse-leadership-key-west)
 - [Thomas G. Bormes Spent 53 Years Making the Small Parts That Help Partial Dentures Work](https://thedynamotimes.com/press-releases/thomas-g-bormes-preat-precision-attachments)
+- [Christopher S. Cardillo Applies Two Decades of Legal Reasoning to Evaluating AI Model Output](https://thedynamotimes.com/press-releases/christopher-s-cardillo-ai-model-evaluation)
+- [Christopher S. Cardillo Directs Three AI Assisted Software Builds From Specification to Production](https://thedynamotimes.com/press-releases/christopher-s-cardillo-ai-assisted-software-builds)
 
 ## Profiles
 - [Jay Adoni](https://thedynamotimes.com/profiles/jay-adoni)
@@ -148,6 +150,7 @@
 - [Ryan Fillmore](https://thedynamotimes.com/profiles/ryan-fillmore)
 - [Aashish Valvani](https://thedynamotimes.com/profiles/aashish-valvani)
 - [Thomas G. Bormes](https://thedynamotimes.com/profiles/thomas-g-bormes)
+- [Christopher S. Cardillo](https://thedynamotimes.com/profiles/christopher-s-cardillo)
 
 ## Pages
 - [Home](https://thedynamotimes.com/)
